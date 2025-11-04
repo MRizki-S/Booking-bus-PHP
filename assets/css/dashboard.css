@@ -1,0 +1,41 @@
+/* Sidebar styling */
+#wrapper {
+    display: flex;
+}
+
+#sidebar-wrapper {
+    width: 250px;
+    min-height: 100vh;
+    transition: all 0.3s;
+}
+
+#wrapper.toggled #sidebar-wrapper {
+    margin-left: -250px;
+}
+
+#sidebar-wrapper .list-group-item {
+    border: none;
+}
+
+#sidebar-wrapper .list-group-item:hover {
+    background-color: #0056b3;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Page content */
+#page-content-wrapper {
+    flex: 1;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    #sidebar-wrapper {
+        margin-left: -250px;
+    }
+    #wrapper.toggled #sidebar-wrapper {
+        margin-left: 0;
+    }
+}
